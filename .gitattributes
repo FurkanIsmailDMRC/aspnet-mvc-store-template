@@ -1,5 +1,5 @@
 ProjeMVC/Content/css/styles.css linguist-vendored=true 
-ProjeMVC/Content/css/* linguist-vendored=true 
-ProjeMVC/Content/js/* linguist-vendored=true 
+ProjeMVC/Content/css/* linguist-vendored
+ProjeMVC/Content/js/* linguist-vendored
 *.min.css linguist-vendored=true 
 *.min.js linguist-vendored=true
