@@ -1,6 +1,5 @@
 ProjeMVC/Content/css/* linguist-vendored 
 ProjeMVC/Content/js/* linguist-vendored 
 *.min.css linguist-vendored 
-*.min.js linguist-vendored
-
+*.min.js linguist-vendored 
 ProjeMVC/Content/css/styles.css linguist-vendored
