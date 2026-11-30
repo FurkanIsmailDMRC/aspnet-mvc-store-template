@@ -1,0 +1,26 @@
+﻿@using ProjeMVC.Models
+@model List<Urun>
+
+@{
+    ViewBag.Title = "Store";
+    Layout = "~/Views/Shared/Layout.cshtml";
+}
+
+<section>
+    <div class="row g-5 mt-2">
+        @foreach (Urun urun in Model)
+        {
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://placehold.co/900x600" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">@urun.UrunAdi</h5>
+                        <p class="card-text">@urun.Aciklama</p>
+                        <p class="card-text">@urun.Fiyat TL</p>
+                        <a href="/home/UrunDetay/@urun.Id" class="btn btn-primary">Ürüne Git</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</section>
